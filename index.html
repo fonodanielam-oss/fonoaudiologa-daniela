@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flga. Daniela Mella | Fonoaudiología</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f5; /* Rosa pastel */
+            color: #4a4a4a;
+            text-align: center;
+        }
+
+        /* Fondo animado sutil */
+        .background-animate {
+            background: linear-gradient(270deg, #fff0f5, #ffe4e1);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container { padding: 40px 20px; max-width: 800px; margin: auto; }
+
+        .logo { width: 250px; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .avatar { width: 150px; margin-top: 20px; }
+
+        .certificaciones {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px 0;
+            box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+        }
+
+        ul { list-style: none; padding: 0; text-align: left; display: inline-block; }
+        li { margin-bottom: 15px; font-size: 1.1em; }
+        li::before { content: "🌸 "; }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-whatsapp:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body class="background-animate">
+
+    <div class="container">
+        <img src="logo.png" alt="Logo Flga. Daniela Mella" class="logo">
+        
+        <br>
+        
+        <img src="foto-animada.gif" alt="Daniela Mella" class="avatar">
+
+        <h1>Flga. Daniela Mella</h1>
+        <p>Motricidad Orofacial • Habla y Lenguaje Infantil</p>
+
+        <div class="certificaciones">
+            <h3>Mis Certificaciones</h3>
+            <ul>
+                <li>Diplomado en Condición del Espectro Autista</li>
+                <li>Diplomado en Motricidad Orofacial (MOF)</li>
+                <li>Especialista en Terapia en Tartamudez Infantil</li>
+                <li>Especialización en Apraxia de Habla Infantil</li>
+            </ul>
+        </div>
+
+        <a href="https://wa.me/56989597057" class="btn-whatsapp">
+            📱 Agendar por WhatsApp
+        </a>
+    </div>
+
+</body>
+</html> 
